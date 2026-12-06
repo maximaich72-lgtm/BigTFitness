@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Big T Fitness — Strength &amp; Conditioning Gym | Mumias Road, Nairobi</title>
+    <meta
+      name="description"
+      content="Big T Fitness is a strength and conditioning gym along Mumias Road (just outside Outer Ring Road), Nairobi. Coached group classes, open gym floor, and measurable progress."
+    />
+    <meta property="og:title" content="Big T Fitness — Strength &amp; Conditioning Gym | Mumias Road, Nairobi" />
+    <meta
+      property="og:description"
+      content="Coached strength and conditioning sessions along Mumias Road, Nairobi. Open daily 5AM–10PM. First visit free."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Full-Screen Navigation Drawer (Desktop & Mobile) -->
+    <div
+      id="nav-drawer"
+      class="nav-drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="drawer-brand"
+      aria-hidden="true"
+      hidden
+    >
+      <div class="nav-drawer-inner">
+        <div class="nav-drawer-top">
+          <a href="#top" class="brand-lockup" id="drawer-brand" data-drawer-close>
+            <svg class="brand-emblem" viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
+              <rect x="2" y="2" width="32" height="32" rx="9" fill="#E5242B" />
+              <path d="M9 11H27V15.5H20.5V26H15.5V15.5H9V11Z" fill="#FFFFFF" />
+            </svg>
+            <span class="brand-wordmark">BIG T</span>
+          </a>
+          <button
+            type="button"
+            class="icon-circle-btn icon-circle-btn--light"
+            id="drawer-close-btn"
+            aria-label="Close navigation menu"
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <path d="M18 6L6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <nav class="nav-drawer-links" aria-label="Full navigation">
+          <a href="#about" data-drawer-close>About</a>
+          <a href="#coaches" data-drawer-close>Coaches</a>
+          <a href="#facilities" data-drawer-close>Facilities</a>
+          <a href="#classes" data-drawer-close>Classes</a>
+          <a href="#membership" data-drawer-close>Membership</a>
+          <a href="#locations" data-drawer-close>Locations</a>
+        </nav>
+
+        <div class="nav-drawer-footer">
+          <div class="nav-drawer-meta">
+            <span class="eyebrow">MUMIAS ROAD • NAIROBI</span>
+            <p>Just outside Outer Ring Road • Open Daily <span data-ph="hours">5AM–10PM</span></p>
+          </div>
+          <a
+            href="#"
+            class="btn-pill btn-pill--white btn-pill--lg"
+            data-wa-message="Hi Big T Fitness! I'd like to book my Free Trial session at the Mumias Road branch."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Book Free Trial on WhatsApp →
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <main id="top" class="page-shell">
+      <!-- =========================================================
+           1. HERO SECTION (100svh, dark gradient, grain, nav)
+           ========================================================= -->
+      <section class="hero-frame" aria-label="Welcome to Big T Fitness">
+        <div class="hero-surface">
+          <!-- Subtle SVG noise overlay -->
+          <div class="hero-grain" aria-hidden="true"></div>
+
+          <!-- Top Navigation Bar (Inside Hero Top, Non-Sticky) -->
+          <header class="site-header">
+            <a href="#top" class="brand-lockup" aria-label="Big T Fitness home">
+              <svg class="brand-emblem" viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
+                <rect x="2" y="2" width="32" height="32" rx="9" fill="#E5242B" />
+                <path d="M9 11H27V15.5H20.5V26H15.5V15.5H9V11Z" fill="#FFFFFF" />
+              </svg>
+              <span class="brand-wordmark">BIG T</span>
+            </a>
+
+            <nav class="site-nav" aria-label="Primary navigation">
+              <a href="#about">About</a>
+              <a href="#classes">Classes</a>
+              <a href="#coaches">Coaches</a>
+              <a href="#facilities">Facilities</a>
+              <a href="#membership">Membership</a>
+            </nav>
+
+            <div class="site-header-actions">
+              <a
+                href="#"
+                class="btn-pill btn-pill--white hero-trial-btn"
+                data-wa-message="Hi Big T Fitness! I'd like to claim a Free Trial at your Mumias Road gym."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Free Trial
+              </a>
+              <button
+                type="button"
+                class="icon-circle-btn hero-menu-btn"
+                id="drawer-open-btn"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="nav-drawer"
+              >
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                  <path d="M4 9h16M4 15h16" />
+                </svg>
+              </button>
+            </div>
+          </header>
+
+          <!-- Giant Display Headline + Enlarged Blended Athlete -->
+          <div class="hero-stage">
+            <h1 class="hero-headline" aria-label="Train With T">TRAIN WITH T</h1>
+
+            <!-- Center Subject Photo overlapping headline & blending into dark backdrop -->
+            <div class="hero-subject-wrap" data-ph="image">
+              <div class="hero-subject-frame">
+                <img
+                  id="hero-subject-img"
+                  class="hero-subject-img"
+                  src="/src/assets/images/hero_athlete.webp"
+                  alt="Strength athlete lifting a loaded Olympic barbell at Big T Fitness"
+                  width="1200"
+                  height="670"
+                  decoding="async"
+                  fetchpriority="high"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Bottom Row: Tagline + Bottom-Right Glass Stat Card -->
+          <div class="hero-bottom">
+            <p class="hero-tagline">
+              The Nairobi gym built for real<br />
+              <em>progress</em>.
+            </p>
+
+            <aside class="hero-stat-card" aria-label="Member community highlight">
+              <div class="hero-stat-left">
+                <div class="hero-stat-num" data-ph="members">500+</div>
+                <div class="hero-avatar-stack" aria-hidden="true">
+                  <img class="hero-avatar-img" src="/src/assets/images/avatar_1.webp" width="38" height="38" alt="" decoding="async" referrerpolicy="no-referrer" />
+                  <img class="hero-avatar-img" src="/src/assets/images/avatar_2.webp" width="38" height="38" alt="" decoding="async" referrerpolicy="no-referrer" />
+                  <img class="hero-avatar-img" src="/src/assets/images/avatar_3.webp" width="38" height="38" alt="" decoding="async" referrerpolicy="no-referrer" />
+                </div>
+                <p class="hero-stat-caption">Active Mumias Rd members</p>
+              </div>
+              <div class="hero-stat-portrait" data-ph="image">
+                <img
+                  id="hero-stat-img"
+                  class="hero-stat-portrait-img"
+                  src="/src/assets/images/hero_stat_member.webp"
+                  width="166"
+                  height="192"
+                  alt="Member training on the Mumias Road gym floor"
+                  decoding="async"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+            </aside>
+          </div>
+
+          <!-- Hero Bottom Borderline Micro-Labels -->
+          <div class="hero-micro-row" aria-label="Club highlights">
+            <div class="hero-micro-item"><span data-ph="hours">Open Daily • 5AM–10PM</span></div>
+            <div class="hero-micro-item hero-micro-item--center"><span data-ph="sessions">40+ Coached Sessions Weekly</span></div>
+            <div class="hero-micro-item hero-micro-item--right"><span>First Visit Free</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           2. ABOUT ISLAND (White Card, 16px inset, 40px radius)
+           ========================================================= -->
+      <section id="about" class="island-section" aria-labelledby="about-statement">
+        <div class="island-card about-grid">
+          <div class="about-media-col">
+            <div class="about-portrait-frame" data-ph="image">
+              <img
+                id="about-club-img"
+                class="about-portrait-img notch-bl"
+                src="/src/assets/images/about_coaching.webp"
+                width="720"
+                height="944"
+                alt="Big T Fitness coach spotting an athlete during a squat session"
+                loading="lazy"
+                decoding="async"
+                referrerpolicy="no-referrer"
+              />
+              <span class="glass-location-pill">Mumias Road • Nairobi</span>
+            </div>
+          </div>
+
+          <div class="about-content-col">
+            <p id="about-statement" class="about-statement word-reveal" data-word-reveal>
+              A strength and conditioning club where every session is coached, every rep is tracked, and every member trains with purpose.
+            </p>
+
+            <ol class="about-pillars">
+              <li class="about-pillar-row scroll-reveal">
+                <span class="pillar-num tabular-nums">01</span>
+                <div class="pillar-copy">
+                  <h3>Coached, not crowded</h3>
+                  <p>Capped group sessions and hands-on floor trainers watching your form on every lift.</p>
+                </div>
+              </li>
+              <li class="about-pillar-row scroll-reveal">
+                <span class="pillar-num tabular-nums">02</span>
+                <div class="pillar-copy">
+                  <h3>Progress you can measure</h3>
+                  <p>Structured strength blocks and body-composition check-ins so you see real gains.</p>
+                </div>
+              </li>
+              <li class="about-pillar-row scroll-reveal">
+                <span class="pillar-num tabular-nums">03</span>
+                <div class="pillar-copy">
+                  <h3>Built around your schedule</h3>
+                  <p>Early morning to late evening floor access plus high-energy coached classes.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           3. COACHES STAGE (Canvas Section)
+           ========================================================= -->
+      <section id="coaches" class="canvas-section coaches-section" aria-labelledby="coaches-headline">
+        <!-- Top Collage Row -->
+        <div class="coaches-collage">
+          <article class="coach-stat-notched notch-tr scroll-reveal">
+            <span class="eyebrow eyebrow--light">COACHES</span>
+            <div class="coach-pct-wrap">
+              <span class="coach-pct-num tabular-nums" id="coach-pct-counter" data-target="100">100</span><span class="coach-pct-sym">%</span>
+            </div>
+            <p class="coach-pct-caption">Certified, full-time &amp; on the floor</p>
+          </article>
+
+          <article class="coach-proof-card scroll-reveal">
+            <span class="proof-index tabular-nums">#01</span>
+            <div class="proof-copy">
+              <h3>Results You Can Actually Measure</h3>
+              <p class="word-reveal" data-word-reveal>
+                Every trainer at our Mumias Road club coaches full-time—programming progressive strength blocks, correcting bar path in real time, and keeping your weekly volume consistent.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Center Stage: Giant 2-Line Headline + Tilted Coach Deck -->
+        <div class="coaches-stage">
+          <h2 id="coaches-headline" class="coaches-bg-headline">
+            <span class="coaches-bg-line">Skilled Quality-Focused</span>
+            <span class="coaches-bg-line coaches-bg-line--muted">Trainers</span>
+          </h2>
+
+          <div class="coaches-deck-controls" tabindex="0" aria-roledescription="carousel" aria-label="Coaching team">
+            <button
+              type="button"
+              class="stage-arrow-btn stage-arrow-btn--ghost"
+              id="coach-prev-btn"
+              aria-label="Previous coach"
+            >
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M11 6l-6 6 6 6" />
+              </svg>
+            </button>
+
+            <div class="coach-card-slot" id="coach-deck" data-ph="image">
+              <article class="coach-card notch-tr" id="coach-card-active">
+                <img
+                  class="coach-card-img"
+                  id="coach-card-img"
+                  src=""
+                  alt="Coach portrait"
+                />
+                <div class="coach-nameplate">
+                  <div class="coach-nameplate-text">
+                    <h3 class="coach-name" id="coach-name" data-ph="coach">Coach Brian</h3>
+                    <p class="coach-specialty" id="coach-specialty">Strength &amp; Hypertrophy</p>
+                  </div>
+                  <div class="coach-dots" role="tablist" aria-label="Select coach" id="coach-dots"></div>
+                </div>
+              </article>
+            </div>
+
+            <button
+              type="button"
+              class="stage-arrow-btn stage-arrow-btn--solid"
+              id="coach-next-btn"
+              aria-label="Next coach"
+            >
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </button>
+          </div>
+
+          <p class="sr-only" id="coach-announcer" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           4. FACILITIES SLIDER (White Island, 16px inset, 40px radius)
+           ========================================================= -->
+      <section id="facilities" class="island-section" aria-labelledby="facilities-heading">
+        <div class="island-card facilities-island">
+          <div class="facilities-layout">
+            <div class="facilities-intro">
+              <h2 id="facilities-heading" class="facilities-title">Take A Tour Of Our Facilities</h2>
+              <p class="facilities-desc">
+                Built along Mumias Road with competition-grade racks, heavy dumbbells, dedicated turf lanes, and calm recovery space for every training day.
+              </p>
+              <div class="facilities-nav">
+                <button
+                  type="button"
+                  class="facility-arrow-btn"
+                  id="facility-prev-btn"
+                  aria-label="Previous facility zone"
+                  aria-disabled="true"
+                  disabled
+                >
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M19 12H5M11 6l-6 6 6 6" />
+                  </svg>
+                </button>
+                <button
+                  type="button"
+                  class="facility-arrow-btn"
+                  id="facility-next-btn"
+                  aria-label="Next facility zone"
+                  aria-disabled="false"
+                >
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="facilities-track" id="facilities-track" tabindex="0" aria-label="Gym facility zones">
+              <!-- Populated and wired in app.js with inline SVG placeholders -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           5. CLASS SCHEDULE (Canvas Section)
+           ========================================================= -->
+      <section id="classes" class="canvas-section schedule-section" aria-labelledby="schedule-heading">
+        <div class="section-header-split">
+          <div>
+            <span class="eyebrow">CLASS SCHEDULE</span>
+            <h2 id="schedule-heading" class="section-h2">Find Your Hour, Then Own It</h2>
+          </div>
+          <p class="section-header-desc">
+            Every group session is coach-led and capped for individual form feedback. Pick a day below and tap Book to reserve your slot on WhatsApp.
+          </p>
+        </div>
+
+        <div class="schedule-tabs" id="schedule-tabs" role="tablist" aria-label="Weekly class schedule days">
+          <!-- Populated dynamically with current week's dates via app.js -->
+        </div>
+
+        <div class="schedule-card" id="schedule-panel" role="tabpanel" aria-live="polite">
+          <!-- Populated dynamically via app.js -->
+        </div>
+      </section>
+
+      <!-- =========================================================
+           6. MEMBERSHIP / PRICING (Canvas Section)
+           ========================================================= -->
+      <section id="membership" class="canvas-section pricing-section" aria-labelledby="pricing-heading">
+        <div class="section-header-split section-header-split--pricing">
+          <div>
+            <span class="eyebrow">MEMBERSHIP</span>
+            <h2 id="pricing-heading" class="section-h2">Pick A Plan, Start Today</h2>
+          </div>
+
+          <!-- Yearly toggle stays in DOM; controlled by CONFIG.showYearlyToggle -->
+          <div class="billing-toggle" id="billing-toggle" role="group" aria-label="Billing cycle" hidden>
+            <button type="button" class="billing-toggle-btn is-active" data-billing="monthly">Monthly</button>
+            <button type="button" class="billing-toggle-btn" data-billing="yearly">Yearly</button>
+          </div>
+        </div>
+
+        <div class="pricing-grid" id="pricing-grid">
+          <!-- Card 1: Daily / Drop-In -->
+          <article class="pricing-card scroll-reveal">
+            <div class="pricing-card-head">
+              <span class="eyebrow">DAILY / DROP-IN</span>
+              <div class="pricing-price-row">
+                <span class="pricing-currency">KES</span>
+                <span class="pricing-amount tabular-nums" data-ph="price" data-monthly="500" data-yearly="500">500</span>
+                <span class="pricing-period" data-period-monthly="/day" data-period-yearly="/day">/day</span>
+              </div>
+              <p class="pricing-sub">Pay as you train, no commitment</p>
+            </div>
+
+            <ul class="pricing-features">
+              <li>Full-day gym floor access</li>
+              <li>Drop into any single group class</li>
+              <li>Locker &amp; hot shower access</li>
+              <li>Coach floor guidance included</li>
+            </ul>
+
+            <a
+              href="#"
+              class="btn-pill btn-pill--outline pricing-cta"
+              data-wa-message="Hi Big T Fitness! I'd like to book a Daily Drop-In Day Pass (KES 500) at Mumias Road."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Book Day Pass
+            </a>
+          </article>
+
+          <!-- Card 2: Monthly Pro (Featured dark card with .notch-tr + red MOST POPULAR pill) -->
+          <article class="pricing-card pricing-card--featured scroll-reveal">
+            <div class="pricing-card-bg notch-tr" aria-hidden="true"></div>
+            <span class="popular-pill">MOST POPULAR</span>
+
+            <div class="pricing-card-content">
+              <div class="pricing-card-head">
+                <span class="eyebrow eyebrow--light">MONTHLY PRO</span>
+                <div class="pricing-price-row">
+                  <span class="pricing-currency">KES</span>
+                  <span class="pricing-amount tabular-nums" data-ph="price" data-monthly="4,500" data-yearly="45,000">4,500</span>
+                  <span class="pricing-period" data-period-monthly="/mo" data-period-yearly="/yr">/mo</span>
+                </div>
+                <p class="pricing-sub">Full access, cancel anytime</p>
+              </div>
+
+              <ul class="pricing-features">
+                <li>Unlimited gym floor access</li>
+                <li>All coached group classes</li>
+                <li>Initial fitness &amp; body assessment</li>
+                <li>Locker &amp; shower access</li>
+                <li>Trainer floor support</li>
+              </ul>
+
+              <a
+                href="#"
+                class="btn-pill btn-pill--white pricing-cta"
+                data-wa-message="Hi Big T Fitness! I'd like to sign up for the Monthly Pro membership (KES 4,500/mo) at Mumias Road."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Choose Monthly Pro
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 3: Quarterly / 3-Month -->
+          <article class="pricing-card scroll-reveal">
+            <div class="pricing-card-head">
+              <span class="eyebrow">QUARTERLY / 3-MONTH</span>
+              <div class="pricing-price-row">
+                <span class="pricing-currency">KES</span>
+                <span class="pricing-amount tabular-nums" data-ph="price" data-monthly="11,500" data-yearly="11,500">11,500</span>
+                <span class="pricing-period" data-period-monthly="/3 mo" data-period-yearly="/3 mo">/3 mo</span>
+              </div>
+              <p class="pricing-sub">Best value for consistent training</p>
+            </div>
+
+            <ul class="pricing-features">
+              <li>90 days unlimited floor &amp; classes</li>
+              <li>Mid-block progress check-ins</li>
+              <li>Locker &amp; shower access</li>
+              <li>Priority coached session booking</li>
+            </ul>
+
+            <a
+              href="#"
+              class="btn-pill btn-pill--outline pricing-cta"
+              data-wa-message="Hi Big T Fitness! I'd like to choose the Quarterly 3-Month plan (KES 11,500) at Mumias Road."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Choose Quarterly
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           7. LOCATIONS (Canvas Section)
+           ========================================================= -->
+      <section id="locations" class="canvas-section locations-section" aria-labelledby="locations-heading">
+        <div class="section-header-split">
+          <div>
+            <span class="eyebrow">LOCATIONS</span>
+            <h2 id="locations-heading" class="section-h2">Train At Mumias Road</h2>
+          </div>
+          <p class="section-header-desc">
+            Conveniently positioned along Mumias Road just outside Outer Ring Road—welcoming members from Buruburu, Donholm, Umoja, and Outer Ring Road.
+          </p>
+        </div>
+
+        <div class="locations-grid">
+          <!-- Left List Card -->
+          <div class="location-list-card scroll-reveal">
+            <div class="location-row">
+              <span class="location-row-num tabular-nums">01</span>
+              <div class="location-row-text">
+                <h3>Big T Fitness — Mumias Road</h3>
+                <p>Just outside Outer Ring Road, along Mumias Road, Nairobi</p>
+              </div>
+              <a
+                href="https://maps.app.goo.gl/Tf3v7t8YZvYCCjEk7"
+                class="location-circle-arrow"
+                data-maps-link
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open Big T Fitness Mumias Road in Google Maps"
+              >
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Map Card + Attached Info Panel -->
+          <div class="location-map-stack scroll-reveal">
+            <div class="location-map-card" role="region" aria-label="Stylized map of Big T Fitness along Mumias Road">
+              <svg class="location-map-svg" viewBox="0 0 760 380" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <defs>
+                  <pattern id="diagHatch" width="16" height="16" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+                    <line x1="0" y1="0" x2="0" y2="16" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1" />
+                  </pattern>
+                </defs>
+                <rect width="760" height="380" fill="url(#diagHatch)" />
+
+                <!-- Secondary neighbourhood grid lines -->
+                <path d="M0 110H760M0 280H760M160 0V380M610 0V380" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5" />
+
+                <!-- Outer Ring Road (major arterial) -->
+                <path d="M210 -20C235 120 248 250 285 400" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="18" fill="none" stroke-linecap="round" />
+                <path d="M210 -20C235 120 248 250 285 400" stroke="#2C2D31" stroke-width="12" fill="none" stroke-linecap="round" />
+
+                <!-- Mumias Road (horizontal/diagonal junction just outside Outer Ring) -->
+                <path d="M-20 205C180 198 460 190 780 175" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="16" fill="none" stroke-linecap="round" />
+                <path d="M-20 205C180 198 460 190 780 175" stroke="#18191C" stroke-width="10" fill="none" stroke-linecap="round" />
+
+                <!-- Junction roundabout / interchange ring -->
+                <circle cx="242" cy="197" r="24" fill="#2C2D31" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="4" />
+
+                <!-- Road Labels -->
+                <text x="485" y="162" fill="#FFFFFF" fill-opacity="0.72" font-family="Inter, sans-serif" font-size="12" font-weight="600" letter-spacing="2.4">MUMIAS ROAD</text>
+                <text transform="translate(204 332) rotate(-81)" fill="#FFFFFF" fill-opacity="0.65" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="2.2">OUTER RING ROAD</text>
+              </svg>
+
+              <span class="map-glass-badge">MUMIAS RD BRANCH</span>
+
+              <!-- Pulsing Red Location Pin -->
+              <div class="map-pin" aria-hidden="true">
+                <span class="map-pin-pulse"></span>
+                <span class="map-pin-core"></span>
+              </div>
+
+              <a
+                href="https://maps.app.goo.gl/Tf3v7t8YZvYCCjEk7"
+                class="btn-pill btn-pill--white map-directions-btn"
+                data-maps-link
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Get directions →
+              </a>
+            </div>
+
+            <!-- Attached Bottom White Info Panel -->
+            <div class="location-info-panel">
+              <h3 class="location-info-title">Big T Fitness Mumias Rd</h3>
+              <div class="location-info-cols">
+                <div class="location-info-col">
+                  <span class="eyebrow">ADDRESS</span>
+                  <p>Just outside Outer Ring Road, along Mumias Road, Nairobi</p>
+                </div>
+                <div class="location-info-col">
+                  <span class="eyebrow">HOURS</span>
+                  <p data-ph="hours">Mon–Sat: 5:30 AM – 9:30 PM • Sun: 8:00 AM – 4:00 PM</p>
+                </div>
+                <div class="location-info-col">
+                  <span class="eyebrow">CONTACT</span>
+                  <p>
+                    <a
+                      href="#"
+                      class="inline-contact-link"
+                      data-wa-message="Hi Big T Fitness! I have a question about the Mumias Road branch."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      0723 033 381 (WhatsApp &amp; Calls)
+                    </a>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           8. CALL-TO-ACTION ISLAND (Dark-to-Red Gradient, 44px radius)
+           ========================================================= -->
+      <section class="island-section cta-section" aria-labelledby="cta-heading">
+        <div class="cta-island">
+          <h2 id="cta-heading" class="cta-headline">YOUR FIRST SESSION IS FREE</h2>
+          <div class="cta-cluster">
+            <p class="cta-copy">
+              Come tour the floor, meet our trainers, and try a free workout at our Mumias Road club. Message us on WhatsApp to book your slot.
+            </p>
+            <a
+              href="#"
+              class="btn-pill btn-pill--white btn-pill--lg cta-whatsapp-btn"
+              data-wa-message="Hi Big T Fitness! I'd like to book my free first session at the Mumias Road club."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Chat on WhatsApp →
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================================================
+         9. FOOTER (Canvas Section)
+         ========================================================= -->
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="#top" class="brand-lockup brand-lockup--dark">
+            <svg class="brand-emblem" viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
+              <rect x="2" y="2" width="32" height="32" rx="9" fill="#E5242B" />
+              <path d="M9 11H27V15.5H20.5V26H15.5V15.5H9V11Z" fill="#FFFFFF" />
+            </svg>
+            <span class="brand-wordmark brand-wordmark--dark">BIG T</span>
+          </a>
+          <p class="footer-tagline">
+            Strength and conditioning along Mumias Road, Nairobi. Coached sessions, serious equipment, measurable progress.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <span class="eyebrow">VISIT</span>
+          <p>
+            Big T Fitness — Mumias Road<br />
+            Just outside Outer Ring Road<br />
+            Nairobi, Kenya
+          </p>
+          <a
+            href="https://maps.app.goo.gl/Tf3v7t8YZvYCCjEk7"
+            class="footer-link"
+            data-maps-link
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Open in Google Maps →
+          </a>
+        </div>
+
+        <div class="footer-col">
+          <span class="eyebrow">HOURS</span>
+          <p data-ph="hours">
+            Mon–Sat: 5:30 AM – 9:30 PM<br />
+            Sun: 8:00 AM – 4:00 PM
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <span class="eyebrow">CONNECT</span>
+          <ul class="footer-links-list">
+            <li>
+              <a
+                href="#"
+                class="footer-link"
+                data-wa-message="Hi Big T Fitness! I'd like to learn more about memberships and classes."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp: 0723 033 381
+              </a>
+            </li>
+            <li>
+              <a href="https://instagram.com" class="footer-link" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </li>
+            <li>
+              <a href="https://tiktok.com" class="footer-link" target="_blank" rel="noopener noreferrer">TikTok</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Big T Fitness</span>
+        <div class="footer-bottom-links">
+          <button type="button" class="footer-legal-btn" id="open-legal-btn">Privacy &amp; Terms</button>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a href="#admin" class="footer-legal-btn" id="open-admin-btn">Admin</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Lightweight Accessible Modal for Privacy & Terms -->
+    <div id="legal-modal" class="legal-modal" role="dialog" aria-modal="true" aria-labelledby="legal-modal-title" hidden>
+      <div class="legal-modal-card">
+        <div class="legal-modal-head">
+          <h2 id="legal-modal-title">Privacy &amp; Club Terms</h2>
+          <button type="button" class="icon-circle-btn icon-circle-btn--dark" id="close-legal-btn" aria-label="Close privacy and terms">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <path d="M18 6L6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <div class="legal-modal-body">
+          <p>
+            <strong>Bookings &amp; Privacy:</strong> This website does not collect or store personal data in cookies or forms. Selecting a booking button opens WhatsApp directly with our Mumias Road front desk so you stay in control of what you share.
+          </p>
+          <p>
+            <strong>Club Conduct &amp; Safety:</strong> First-time visitors receive a complimentary floor orientation. Please bring clean indoor training shoes, a workout towel, and follow coach instructions in free-weight zones.
+          </p>
+          <p>
+            <strong>Membership Terms:</strong> Day passes are valid for the calendar day of issue. Monthly Pro plans renew monthly and can be paused or cancelled via WhatsApp prior to your billing date.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Interactive Admin Editor Drawer / Modal -->
+    <div
+      id="admin-modal"
+      class="admin-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="admin-modal-title"
+      hidden
+    >
+      <div class="admin-panel">
+        <div class="admin-panel-head">
+          <div>
+            <span class="eyebrow eyebrow--light">BIG T FITNESS • CLUB CMS</span>
+            <h2 id="admin-modal-title">Site Content Editor</h2>
+          </div>
+          <div class="admin-head-actions">
+            <button type="button" class="admin-btn admin-btn--accent" id="admin-publish-btn" hidden>
+              Publish Live to Cloudflare
+            </button>
+            <button type="button" class="admin-btn admin-btn--ghost" id="admin-copy-js-btn" hidden>
+              Copy JS Snippet
+            </button>
+            <button type="button" class="admin-btn admin-btn--danger" id="admin-reset-btn" hidden>
+              Reset to Default
+            </button>
+            <button type="button" class="admin-btn admin-btn--ghost" id="admin-lock-btn" hidden>
+              Lock
+            </button>
+            <button
+              type="button"
+              class="icon-circle-btn icon-circle-btn--light"
+              id="close-admin-btn"
+              aria-label="Close Admin Editor"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                <path d="M18 6L6 18M6 6l12 12" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <p class="admin-status-bar" id="admin-status-bar" aria-live="polite" hidden></p>
+
+        <!-- Admin Token Gate (stored only in sessionStorage for active tab) -->
+        <form id="admin-lock-screen" class="admin-lock-screen">
+          <div class="admin-lock-box">
+            <span class="eyebrow eyebrow--light">ADMIN TOKEN REQUIRED</span>
+            <h3>Unlock Mumias Road Content Editor</h3>
+            <p class="admin-lock-hint">
+              Enter your Admin Token to edit pricing, schedule, coaches, and photos and publish live via Cloudflare KV. Stored only in this browser tab&apos;s sessionStorage.
+            </p>
+            <label class="admin-field">
+              <span>Admin Token</span>
+              <input
+                type="password"
+                id="admin-token-input"
+                class="admin-input"
+                autocomplete="off"
+                placeholder="Paste Admin Token"
+                required
+              />
+            </label>
+            <p class="admin-error-msg" id="admin-token-error" role="alert" hidden></p>
+            <button type="submit" class="admin-btn admin-btn--accent">Unlock Editor</button>
+          </div>
+        </form>
+
+        <!-- Editor Body (shown when unlocked) -->
+        <div id="admin-editor-body" class="admin-editor-body" hidden>
+          <div class="admin-tabs" role="tablist" aria-label="Admin editor sections">
+            <button type="button" class="admin-tab is-active" role="tab" aria-selected="true" data-admin-tab="pricing">
+              Pricing (KES)
+            </button>
+            <button type="button" class="admin-tab" role="tab" aria-selected="false" data-admin-tab="schedule">
+              Training Schedule
+            </button>
+            <button type="button" class="admin-tab" role="tab" aria-selected="false" data-admin-tab="coaches">
+              Coaches
+            </button>
+            <button type="button" class="admin-tab" role="tab" aria-selected="false" data-admin-tab="media">
+              Photos &amp; Placeholders
+            </button>
+          </div>
+
+          <div class="admin-tab-panels">
+            <section class="admin-tab-panel" id="admin-panel-pricing" role="tabpanel"></section>
+            <section class="admin-tab-panel" id="admin-panel-schedule" role="tabpanel" hidden></section>
+            <section class="admin-tab-panel" id="admin-panel-coaches" role="tabpanel" hidden></section>
+            <section class="admin-tab-panel" id="admin-panel-media" role="tabpanel" hidden></section>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hovering Floating WhatsApp Icon Button -->
+    <a
+      href="#"
+      class="wa-float-btn"
+      id="wa-float-btn"
+      data-wa-message="Hi Big T Fitness! I'd like to book a session or ask about memberships at Mumias Road."
+      data-wa-context="Quick Chat"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat with Big T Fitness on WhatsApp"
+    >
+      <svg class="wa-float-icon" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+        <path d="M12.04 2C6.51 2 2.02 6.49 2.02 12.02c0 1.77.46 3.5 1.34 5.02L2 22l5.09-1.33a10 10 0 0 0 4.95 1.31h.01c5.53 0 10.02-4.49 10.02-10.02A9.97 9.97 0 0 0 12.04 2Zm5.82 14.23c-.25.7-1.44 1.34-2 1.42-.51.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.62-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.38.79-.38.2 0 .39 0 .56.01.18.01.42-.07.66.5.25.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.08.13.08.73-.17 1.43Z" />
+      </svg>
+      <span class="wa-float-label">WhatsApp</span>
+    </a>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
