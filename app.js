@@ -5,7 +5,8 @@
 
 const CONFIG = {
   whatsapp: "254723033381",
-  mapsUrl: "https://maps.app.goo.gl/Tf3v7t8YZvYCCjEk7",
+  mapsUrl: "https://maps.app.goo.gl/mdrgoo5vBsFRdgJA8",
+  coordinates: { lat: -1.271859, lng: 36.8800751 },
   gymName: "Big T Fitness",
   branchName: "Mumias Road",
   showYearlyToggle: false, // Hidden until confirmed with management
@@ -453,6 +454,7 @@ document.addEventListener("DOMContentLoaded", () => {
   renderPricingSection();
   initPricingToggle();
   initLegalModal();
+  initLocationMapToggle();
   initAdminEditor();
   hydrateRemoteConfig();
 });
@@ -1131,6 +1133,34 @@ function initLegalModal() {
     if (event.key === "Escape" && !modal.hidden) {
       closeModal();
     }
+  });
+}
+
+function initLocationMapToggle() {
+  const toggleBtn = document.getElementById("map-mode-toggle");
+  const svgMap = document.getElementById("location-map-svg");
+  const iframeMap = document.getElementById("location-map-iframe");
+  const pin = document.getElementById("location-map-pin");
+  const coordsBadge = document.getElementById("map-coords-badge");
+  if (!toggleBtn || !svgMap || !iframeMap) return;
+
+  toggleBtn.addEventListener("click", () => {
+    const showingLive = toggleBtn.getAttribute("aria-pressed") === "true";
+    const nextLive = !showingLive;
+
+    if (nextLive && !iframeMap.getAttribute("src")) {
+      const embedUrl = iframeMap.getAttribute("data-src");
+      if (embedUrl) {
+        iframeMap.setAttribute("src", embedUrl);
+      }
+    }
+
+    iframeMap.hidden = !nextLive;
+    svgMap.hidden = nextLive;
+    if (pin) pin.hidden = nextLive;
+    if (coordsBadge) coordsBadge.hidden = nextLive;
+    toggleBtn.setAttribute("aria-pressed", String(nextLive));
+    toggleBtn.textContent = nextLive ? "Vector Map" : "Live Map";
   });
 }
 

@@ -534,10 +534,10 @@
               <span class="location-row-num tabular-nums">01</span>
               <div class="location-row-text">
                 <h3>Big T Fitness — Mumias Road</h3>
-                <p>Just outside Outer Ring Road, along Mumias Road, Nairobi</p>
+                <p>Mumias Road (just west of Outer Ring Rd), Uhuru, Nairobi</p>
               </div>
               <a
-                href="https://maps.app.goo.gl/Tf3v7t8YZvYCCjEk7"
+                href="https://maps.app.goo.gl/mdrgoo5vBsFRdgJA8"
                 class="location-circle-arrow"
                 data-maps-link
                 target="_blank"
@@ -553,44 +553,100 @@
 
           <!-- Right Map Card + Attached Info Panel -->
           <div class="location-map-stack scroll-reveal">
-            <div class="location-map-card" role="region" aria-label="Stylized map of Big T Fitness along Mumias Road">
-              <svg class="location-map-svg" viewBox="0 0 760 380" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <div class="location-map-card" role="region" aria-label="Map of Big T Fitness along Mumias Road at 1.2719° S, 36.8801° E">
+              <svg class="location-map-svg" id="location-map-svg" viewBox="0 0 760 380" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
                 <defs>
                   <pattern id="diagHatch" width="16" height="16" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
-                    <line x1="0" y1="0" x2="0" y2="16" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1" />
+                    <line x1="0" y1="0" x2="0" y2="16" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1" />
                   </pattern>
                 </defs>
                 <rect width="760" height="380" fill="url(#diagHatch)" />
 
-                <!-- Secondary neighbourhood grid lines -->
-                <path d="M0 110H760M0 280H760M160 0V380M610 0V380" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5" />
+                <!-- Neighbourhood side streets (Uhuru Estate & Kariobangi South) -->
+                <g stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <!-- Ol Leleshwa Road (north loop off Mumias Rd) -->
+                  <path d="M179.5 177.5 L180.9 88.3 L187.1 57.5 L270.0 59.1 L282.2 65.1 L287.3 73.4 L289.0 141.4 L293.2 178.7" />
+                  <!-- Wangombe Road & Uhuru Estate residential streets -->
+                  <path d="M293.2 178.7 L292.4 228.2 L293.6 264.5 L295.3 345.2 L294.6 393.0" />
+                  <path d="M82.9 264.2 L143.7 266.2 L293.6 264.5" />
+                  <path d="M130.9 303.3 L239.6 301.9" />
+                  <path d="M145.5 346.7 L160.1 343.4 L158.7 303.3" />
+                  <path d="M295.3 345.2 L233.5 345.8 L218.5 343.5 L214.9 301.3" />
+                  <path d="M-10.4 227.8 L79.1 228.1 L159.9 226.5" />
+                  <!-- Kariobangi South blocks (east of Outer Ring Rd) -->
+                  <path d="M541.5 -9.6 L650.7 -5.7 L767.3 10.6" />
+                  <path d="M579.0 22.1 L758.5 38.8" />
+                  <path d="M579.2 59.0 L760.0 75.9" />
+                  <path d="M579.5 97.1 L761.9 114.7" />
+                  <path d="M578.7 -12.7 L579.6 119.0 L621.0 126.8" />
+                  <path d="M706.3 1.7 L704.4 117.5" />
+                  <path d="M535.6 185.2 L546.8 188.2 L576.1 260.9 L610.5 299.6 L628.1 296.8 L750.0 223.3" />
+                </g>
 
-                <!-- Outer Ring Road (major arterial) -->
-                <path d="M210 -20C235 120 248 250 285 400" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="18" fill="none" stroke-linecap="round" />
-                <path d="M210 -20C235 120 248 250 285 400" stroke="#2C2D31" stroke-width="12" fill="none" stroke-linecap="round" />
+                <!-- Outer Ring Road (major arterial running NNW-SSE along the EAST side) -->
+                <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <!-- Service / slip ramps -->
+                  <path d="M434.6 18.2 L467.2 110.8 L482.4 151.7 L501.4 211.2 L547.9 338.5 L575.0 410" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="8" />
+                  <path d="M474.2 23.8 L518.0 142.5 L534.0 182.1 L560.9 245.3 L612.0 390" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="8" />
+                  <!-- Dual carriageways -->
+                  <path d="M425.2 -39.6 L476.1 98.1 L516.3 206.5 L553.5 312.1 L586.5 412.6" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="14" />
+                  <path d="M425.2 -39.6 L476.1 98.1 L516.3 206.5 L553.5 312.1 L586.5 412.6" stroke="#2C2D31" stroke-width="9" />
+                  <path d="M449.3 -22.3 L492.9 94.5 L535.5 215.5 L563.7 291.5 L600.8 400.8" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="14" />
+                  <path d="M449.3 -22.3 L492.9 94.5 L535.5 215.5 L563.7 291.5 L600.8 400.8" stroke="#2C2D31" stroke-width="9" />
+                </g>
 
-                <!-- Mumias Road (horizontal/diagonal junction just outside Outer Ring) -->
-                <path d="M-20 205C180 198 460 190 780 175" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="16" fill="none" stroke-linecap="round" />
-                <path d="M-20 205C180 198 460 190 780 175" stroke="#18191C" stroke-width="10" fill="none" stroke-linecap="round" />
+                <!-- Mumias Road (E-W corridor curving South along the West, splitting at Outer Ring Rd) -->
+                <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <!-- Split approach arms meeting Outer Ring Road -->
+                  <path d="M377.4 177.6 L437.1 160.4 L482.4 151.7 L518.0 142.5" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="11" />
+                  <path d="M377.4 177.6 L437.1 160.4 L482.4 151.7 L518.0 142.5" stroke="#18191C" stroke-width="6.5" />
+                  <path d="M377.4 177.6 L430.8 178.2 L467.2 172.1 L515.4 185.3 L534.0 182.1" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="11" />
+                  <path d="M377.4 177.6 L430.8 178.2 L467.2 172.1 L515.4 185.3 L534.0 182.1" stroke="#18191C" stroke-width="6.5" />
+                  <!-- Main Mumias Road west & south bend -->
+                  <path d="M377.4 177.6 L179.5 177.5 L100.0 177.9 C84.0 179.5 79.5 186.5 79.5 198.0 L82.9 282.5 L82.0 398.0" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="15" />
+                  <path d="M377.4 177.6 L179.5 177.5 L100.0 177.9 C84.0 179.5 79.5 186.5 79.5 198.0 L82.9 282.5 L82.0 398.0" stroke="#18191C" stroke-width="9.5" />
+                </g>
 
-                <!-- Junction roundabout / interchange ring -->
-                <circle cx="242" cy="197" r="24" fill="#2C2D31" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="4" />
-
-                <!-- Road Labels -->
-                <text x="485" y="162" fill="#FFFFFF" fill-opacity="0.72" font-family="Inter, sans-serif" font-size="12" font-weight="600" letter-spacing="2.4">MUMIAS ROAD</text>
-                <text transform="translate(204 332) rotate(-81)" fill="#FFFFFF" fill-opacity="0.65" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="2.2">OUTER RING ROAD</text>
+                <!-- Neighbourhood & Street Labels -->
+                <text x="172" y="160" fill="#FFFFFF" fill-opacity="0.82" font-family="Inter, sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.4">MUMIAS ROAD</text>
+                <text transform="translate(546 42) rotate(70)" fill="#FFFFFF" fill-opacity="0.78" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="2.2">OUTER RING ROAD</text>
+                <text transform="translate(279 342) rotate(-90)" fill="#FFFFFF" fill-opacity="0.46" font-family="Inter, sans-serif" font-size="9.5" font-weight="500" letter-spacing="1.6">WANGOMBE RD</text>
+                <text x="128" y="328" fill="#FFFFFF" fill-opacity="0.32" font-family="Inter, sans-serif" font-size="10" font-weight="600" letter-spacing="2.2">UHURU ESTATE</text>
               </svg>
 
-              <span class="map-glass-badge">MUMIAS RD BRANCH</span>
+              <!-- Lazy-loaded Live Interactive OpenStreetMap View (toggled on click) -->
+              <iframe
+                id="location-map-iframe"
+                class="location-map-iframe"
+                title="Live street map centered on Big T Fitness, Mumias Road, Nairobi (-1.271859, 36.8800751)"
+                data-src="https://www.openstreetmap.org/export/embed.html?bbox=36.8768%2C-1.2742%2C36.8834%2C-1.2695&amp;layer=mapnik&amp;marker=-1.271859%2C36.8800751"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                hidden
+              ></iframe>
 
-              <!-- Pulsing Red Location Pin -->
-              <div class="map-pin" aria-hidden="true">
+              <div class="map-top-bar">
+                <span class="map-glass-badge">MUMIAS RD BRANCH</span>
+                <button
+                  type="button"
+                  class="map-mode-toggle"
+                  id="map-mode-toggle"
+                  aria-pressed="false"
+                >
+                  Live Map
+                </button>
+              </div>
+
+              <!-- Pulsing Red Location Pin centered on exact (-1.271859, 36.8800751) -->
+              <div class="map-pin" id="location-map-pin" aria-hidden="true">
                 <span class="map-pin-pulse"></span>
                 <span class="map-pin-core"></span>
               </div>
 
+              <span class="map-coords-badge tabular-nums" id="map-coords-badge">1.2719° S, 36.8801° E</span>
+
               <a
-                href="https://maps.app.goo.gl/Tf3v7t8YZvYCCjEk7"
+                href="https://maps.app.goo.gl/mdrgoo5vBsFRdgJA8"
                 class="btn-pill btn-pill--white map-directions-btn"
                 data-maps-link
                 target="_blank"
@@ -606,7 +662,7 @@
               <div class="location-info-cols">
                 <div class="location-info-col">
                   <span class="eyebrow">ADDRESS</span>
-                  <p>Just outside Outer Ring Road, along Mumias Road, Nairobi</p>
+                  <p>Mumias Road (just west of Outer Ring Rd), Uhuru, Nairobi</p>
                 </div>
                 <div class="location-info-col">
                   <span class="eyebrow">HOURS</span>
@@ -682,7 +738,7 @@
             Nairobi, Kenya
           </p>
           <a
-            href="https://maps.app.goo.gl/Tf3v7t8YZvYCCjEk7"
+            href="https://maps.app.goo.gl/mdrgoo5vBsFRdgJA8"
             class="footer-link"
             data-maps-link
             target="_blank"
